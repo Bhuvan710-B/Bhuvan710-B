@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="290" viewBox="0 0 1000 290" role="img" aria-labelledby="title desc">
+<title id="title">From curiosity to code</title>
+<desc id="desc">An animated fictional terminal sequence: start with a what-if, build a first version, debug, learn, repeat. Next: explore the projects.</desc>
+<defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#21102f"/><stop offset="1" stop-color="#130b1d"/></linearGradient></defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:18px}
+.type{animation:type 16s linear infinite}.a{animation:lineA 16s infinite}.b{animation:lineB 16s infinite}.c{animation:lineC 16s infinite}.d{animation:lineD 16s infinite}.cursor{animation:blink 1s steps(2,end) infinite}
+@keyframes type{0%{width:0}18%,92%{width:850px}100%{width:0}}
+@keyframes lineA{0%,22%{opacity:0}25%,92%{opacity:1}100%{opacity:0}}
+@keyframes lineB{0%,37%{opacity:0}40%,92%{opacity:1}100%{opacity:0}}
+@keyframes lineC{0%,52%{opacity:0}55%,92%{opacity:1}100%{opacity:0}}
+@keyframes lineD{0%,68%{opacity:0}71%,92%{opacity:1}100%{opacity:0}}
+@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.type,.a,.b,.c,.d,.cursor{animation:none}.cursor{display:none}}
+</style>
+<defs><clipPath id="typing"><rect class="type" x="30" y="65" width="850" height="38"/></clipPath></defs>
+<rect x="1" y="1" width="998" height="288" rx="14" fill="url(#panel)" stroke="#493951"/>
+<path d="M1 45H999" stroke="#372d40"/>
+<circle cx="24" cy="23" r="5" fill="#b66d88"/><circle cx="43" cy="23" r="5" fill="#c9a877"/><circle cx="62" cy="23" r="5" fill="#83b09e"/>
+<text x="500" y="28" text-anchor="middle" fill="#9b8cae" style="font-size:12px;letter-spacing:2px">THE BUILD LOOP</text>
+<text x="30" y="91" fill="#dcc2ff" clip-path="url(#typing)"><tspan fill="#c8a4f2">❯ </tspan>./build --from "what if?"</text>
+<text class="a" x="30" y="132" fill="#bbaaca"><tspan fill="#a38ac6">[01] </tspan>Start with something I wish existed.</text>
+<text class="b" x="30" y="170" fill="#bbaaca"><tspan fill="#a38ac6">[02] </tspan>Build it. Break it. Figure out why.</text>
+<text class="c" x="30" y="208" fill="#bbaaca"><tspan fill="#a38ac6">[03] </tspan>Fix one thing. Try it again.</text>
+<g class="d"><text x="30" y="257" fill="#c8a4f2">❯ A couple of things I have been working on:</text><rect class="cursor" x="550" y="241" width="10" height="20" rx="1" fill="#c5a3eb"/></g>
+</svg>
