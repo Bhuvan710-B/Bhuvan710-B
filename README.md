@@ -16,13 +16,13 @@
 
 ### Languages
 
-<p><img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="58" height="58" alt="Python" title="Python" /> <img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="58" height="58" alt="Java" title="Java" /> <img src="https://skillicons.dev/icons?i=cpp&amp;theme=dark" width="58" height="58" alt="C++" title="C++" /> <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="58" height="58" alt="JavaScript" title="JavaScript" /></p>
+<p><a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="58" height="58" alt="Python" title="Python" /></a> <a href="https://dev.java/"><img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="58" height="58" alt="Java" title="Java" /></a> <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp&amp;theme=dark" width="58" height="58" alt="C++" title="C++" /></a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="58" height="58" alt="JavaScript" title="JavaScript" /></a></p>
 
 Python · Java · C++ · JavaScript
 
 ### Frameworks & libraries
 
-<p><img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="58" height="58" alt="React" title="React" /></p>
+<p><a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="58" height="58" alt="React" title="React" /></a></p>
 
 React
 
@@ -45,6 +45,8 @@ React
 </p>
 
 [Try Emberfit live](https://emberfit-bb2.pages.dev/) · [View source](https://github.com/Bhuvan710-B/emberfit)
+
+[LinkedIn profile](https://www.linkedin.com/in/bhuvan-bhandari-9b5a88422/)
 
 ## ✦ Get in touch
 
